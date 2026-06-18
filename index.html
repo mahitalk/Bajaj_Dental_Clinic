@@ -1,0 +1,2918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bajaj Dental Clinic | Dr. Gaurav Bajaj - Best Dental Clinic in Jhansi</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Looking for the best dental clinic in Jhansi? Visit Dr. Gaurav Bajaj at Bajaj Dental Clinic for high-quality, painless dental treatments. Root Canal, Implants, Braces, Whitening & more. Book an appointment today!">
+    <meta name="keywords" content="Dental Clinic Jhansi, Dentist in Jhansi, Dr Gaurav Bajaj, Root Canal Jhansi, Dental Implants Jhansi, Braces Jhansi, Teeth Whitening Jhansi, Pariwar Plaza Sipri Bazar">
+    <meta name="author" content="Dr. Gaurav Bajaj">
+    <meta property="og:title" content="Bajaj Dental Clinic | Dr. Gaurav Bajaj - Jhansi">
+    <meta property="og:description" content="Experience professional, painless, and premium dental care in Jhansi. Root Canal, Implants, Orthodontics, and pediatric dentistry.">
+    <meta property="og:image" content="assets/gallery_treatment.png">
+    <meta property="og:url" content="https://www.bajajdentalclinic.com">
+    
+    <!-- Google Fonts (Poppins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* --- DESIGN SYSTEM & CSS VARIABLES --- */
+        :root {
+            --primary: #0B2545;        /* Deep Navy Blue */
+            --primary-light: #134074;  /* Medium Navy */
+            --accent: #D4AF37;         /* Soft Gold */
+            --accent-hover: #C5A059;   /* Darker Gold */
+            --bg-light: #F4F7FB;       /* Light Slate Blue for sections */
+            --bg-white: #FFFFFF;       /* Pure White */
+            --text-dark: #1F2937;      /* Dark Charcoal for headings */
+            --text-muted: #4B5563;     /* Muted Gray for body text */
+            --text-light: #F9FAFB;     /* White/Light Gray for dark sections */
+            --border-color: #E5E7EB;   /* Soft border color */
+            --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --max-width: 1200px;
+        }
+
+        /* --- BASE STYLES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-white);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            line-height: 1.25;
+            margin-bottom: 0.5rem;
+        }
+
+        p {
+            color: var(--text-muted);
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            font-weight: 300;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition-smooth);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* --- BUTTONS & CALL TO ACTIONS --- */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.8rem 1.8rem;
+            font-size: 0.95rem;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            gap: 8px;
+            border: 2px solid transparent;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: var(--bg-white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-light);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-accent {
+            background-color: var(--accent);
+            color: var(--primary);
+        }
+
+        .btn-accent:hover {
+            background-color: var(--accent-hover);
+            color: var(--primary);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--accent);
+            color: var(--primary);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-outline-white {
+            background-color: transparent;
+            border-color: var(--bg-white);
+            color: var(--bg-white);
+        }
+
+        .btn-outline-white:hover {
+            background-color: var(--bg-white);
+            color: var(--primary);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* --- SECTION HEADER --- */
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 3rem auto;
+        }
+
+        .section-header h2 {
+            font-size: 2.25rem;
+            color: var(--primary);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 1rem;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent);
+            border-radius: 2px;
+        }
+
+        .section-header p {
+            margin-top: 1rem;
+            font-size: 1.1rem;
+        }
+
+        /* --- NAVIGATION BAR --- */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            transition: var(--transition-smooth);
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: var(--shadow-sm);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(229, 231, 235, 0.5);
+        }
+
+        header.scrolled {
+            padding: 0.5rem 0;
+            background-color: var(--primary);
+            border-bottom: none;
+        }
+
+        header.scrolled .logo-text {
+            color: var(--bg-white);
+        }
+
+        header.scrolled .logo-subtext {
+            color: var(--accent);
+        }
+
+        header.scrolled nav a {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        header.scrolled nav a:hover,
+        header.scrolled nav a.active {
+            color: var(--accent);
+        }
+
+        header.scrolled .nav-cta {
+            background-color: var(--accent);
+            color: var(--primary);
+        }
+
+        header.scrolled .nav-cta:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+            transition: var(--transition-smooth);
+        }
+
+        header.scrolled .nav-container {
+            height: 65px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            font-size: 2rem;
+            color: var(--accent);
+            animation: pulse 2s infinite ease-in-out;
+        }
+
+        .logo-details {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-text {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--primary);
+            letter-spacing: 0.5px;
+            transition: var(--transition-smooth);
+        }
+
+        .logo-subtext {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: var(--transition-smooth);
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin: 0 auto;
+        }
+
+        .desktop-cta-only {
+            display: inline-flex;
+        }
+
+        .mobile-cta-only {
+            display: none;
+        }
+
+        nav a {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--primary);
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent);
+            transition: var(--transition-smooth);
+        }
+
+        nav a:hover::after,
+        nav a.active::after {
+            width: 100%;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: var(--accent);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            cursor: pointer;
+            border: none;
+            background: transparent;
+            z-index: 1001;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 25px;
+            height: 3px;
+            background-color: var(--primary);
+            border-radius: 3px;
+            transition: var(--transition-smooth);
+        }
+
+        header.scrolled .hamburger span {
+            background-color: var(--bg-white);
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: translateY(9px) rotate(45deg);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: translateY(-9px) rotate(-45deg);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 80px;
+            color: var(--bg-white);
+            background-color: var(--primary);
+            overflow: hidden;
+        }
+
+        .hero-bg-slider {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+
+        .hero-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            opacity: 0;
+            transition: opacity 0.8s ease-in-out, transform 0.8s ease-in-out;
+            transform: scale(1.08);
+            z-index: 0;
+        }
+
+        .hero-slide.active {
+            opacity: 1;
+            transform: scale(1);
+            z-index: 1;
+        }
+
+        .hero .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            align-items: center;
+            gap: 2rem;
+            width: 100%;
+        }
+
+        .hero-content {
+            padding: 2rem 0;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: rgba(212, 175, 55, 0.15);
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            color: var(--accent);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.15;
+            color: var(--bg-white);
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+            white-space: nowrap;
+        }
+
+        .hero-content p {
+            font-size: 1.15rem;
+            color: rgba(255, 255, 255, 0.95);
+            margin-bottom: 2rem;
+            max-width: 600px;
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 2.5rem;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 2.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            padding-top: 2rem;
+        }
+
+        .stat-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .stat-value {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.7);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Hero Slideshow Navigation Arrows */
+        .hero-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: var(--bg-white);
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 10;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition-smooth);
+            color: var(--primary);
+            font-size: 1.1rem;
+        }
+        .hero-arrow:hover {
+            background-color: var(--accent);
+            color: var(--primary);
+            transform: translateY(-50%) scale(1.1);
+        }
+        .hero-arrow-left {
+            left: 20px;
+        }
+        .hero-arrow-right {
+            right: 20px;
+        }
+        @media (max-width: 768px) {
+            .hero-arrow {
+                display: none;
+            }
+        }
+
+        /* --- ABOUT SECTION --- */
+        .about {
+            padding: 7rem 0;
+            background-color: var(--bg-white);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-image-wrapper {
+            position: relative;
+        }
+
+        .about-image-card {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            z-index: 2;
+        }
+
+        .about-image-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(11, 37, 69, 0) 60%, rgba(11, 37, 69, 0.5) 100%);
+        }
+
+        .about-experience-badge {
+            position: absolute;
+            bottom: 25px;
+            right: -25px;
+            background-color: var(--accent);
+            color: var(--primary);
+            padding: 1.2rem 1.8rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-lg);
+            text-align: center;
+            z-index: 3;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .about-experience-badge .years {
+            font-size: 1.8rem;
+            font-weight: 800;
+            display: block;
+            line-height: 1;
+        }
+
+        .about-experience-badge .text {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .about-image-wrapper::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            width: 150px;
+            height: 150px;
+            border-top: 4px solid var(--accent);
+            border-left: 4px solid var(--accent);
+            z-index: 1;
+            border-top-left-radius: 12px;
+        }
+
+        .about-image-wrapper::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: -20px;
+            width: 150px;
+            height: 150px;
+            border-bottom: 4px solid var(--primary);
+            border-left: 4px solid var(--primary);
+            z-index: 1;
+            border-bottom-left-radius: 12px;
+        }
+
+        .about-content h3 {
+            font-size: 1.25rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+        }
+
+        .about-content h2 {
+            font-size: 2.25rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-content p {
+            margin-bottom: 1.5rem;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .about-feature-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .about-feature-item i {
+            color: var(--accent);
+            font-size: 1.1rem;
+        }
+
+        .about-feature-item span {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-dark);
+        }
+
+        /* --- SERVICES SECTION --- */
+        .services {
+            padding: 7rem 0;
+            background-color: var(--bg-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background-color: var(--bg-white);
+            border-radius: 16px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid rgba(229, 231, 235, 0.5);
+            transition: var(--transition-smooth);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            height: 100%;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(212, 175, 55, 0.4);
+            box-shadow: var(--shadow-md);
+        }
+
+        .service-image-wrapper {
+            position: relative;
+            width: 100%;
+            height: 170px;
+            overflow: hidden;
+            background-color: var(--primary-light);
+        }
+
+        .service-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+
+        .service-card:hover .service-img {
+            transform: scale(1.08);
+        }
+
+        .service-card-body {
+            padding: 1.8rem 1.5rem;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .service-card-body h3 {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-bottom: 0.75rem;
+            font-weight: 700;
+        }
+
+        .service-card-body p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 0;
+            line-height: 1.6;
+            font-weight: 300;
+            flex-grow: 1;
+        }
+
+        /* --- WHY CHOOSE US --- */
+        .why-choose {
+            padding: 7rem 0;
+            background-color: var(--bg-white);
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .why-card {
+            background-color: var(--bg-light);
+            border-radius: 12px;
+            padding: 2.5rem 2rem;
+            border-top: 4px solid var(--primary);
+            transition: var(--transition-smooth);
+            text-align: center;
+        }
+
+        .why-card:hover {
+            transform: translateY(-5px);
+            border-top-color: var(--accent);
+            box-shadow: var(--shadow-md);
+        }
+
+        .why-icon {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+        }
+
+        .why-card h3 {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .why-card p {
+            font-size: 0.9rem;
+            margin-bottom: 0;
+        }
+
+        /* --- GALLERY SECTION --- */
+        .gallery {
+            padding: 7rem 0;
+            background-color: var(--bg-light);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+            cursor: pointer;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(11, 37, 69, 0.9) 0%, rgba(11, 37, 69, 0.2) 100%);
+            display: flex;
+            align-items: flex-end;
+            justify-content: flex-start;
+            padding: 1.5rem;
+            opacity: 0;
+            transition: var(--transition-smooth);
+        }
+
+        .gallery-overlay span {
+            color: var(--bg-white);
+            font-size: 1.1rem;
+            font-weight: 600;
+            transform: translateY(15px);
+            transition: var(--transition-smooth);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-item:hover .gallery-overlay span {
+            transform: translateY(0);
+        }
+
+        /* --- REVIEWS SECTION --- */
+        .reviews {
+            padding: 7rem 0;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: var(--bg-white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .reviews-container {
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+            width: 100%;
+        }
+
+        .reviews-header-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 2rem;
+            width: 100%;
+        }
+
+        .reviews-title-block {
+            max-width: 650px;
+        }
+
+        .reviews-title-block h2 {
+            color: var(--bg-white);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .reviews-title-block p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 0;
+        }
+
+        .google-rating-card-horizontal {
+            background-color: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            padding: 1.5rem 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            flex-shrink: 0;
+        }
+
+        .google-logo-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        .google-logo-row i {
+            color: #4285F4;
+        }
+
+        .rating-details-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .rating-big {
+            font-size: 2.25rem;
+            font-weight: 800;
+            line-height: 1;
+        }
+
+        .stars-row {
+            color: var(--accent);
+            font-size: 1.1rem;
+            display: flex;
+            gap: 3px;
+        }
+
+        .rating-sub {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .reviews-slider-outer {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            padding: 1rem 0;
+        }
+
+        .reviews-slider-track {
+            display: flex;
+            gap: 2rem;
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            width: 100%;
+        }
+
+        .review-card-item {
+            flex: 0 0 calc(33.333% - 1.333rem); /* 3 cards on desktop */
+            background-color: var(--bg-white);
+            color: var(--text-dark);
+            border-radius: 12px;
+            padding: 2.5rem 2rem;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 280px;
+            transition: var(--transition-smooth);
+        }
+
+        .review-card-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .review-card-item::before {
+            content: '“';
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-size: 5rem;
+            color: rgba(212, 175, 55, 0.12);
+            font-family: serif;
+            line-height: 1;
+        }
+
+        .review-card-text {
+            font-size: 1rem;
+            font-style: italic;
+            color: var(--text-dark);
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 1;
+            flex-grow: 1;
+        }
+
+        .review-card-rating {
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+            display: flex;
+            gap: 2px;
+        }
+
+        .review-card-user {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-top: 1px solid var(--border-color);
+            padding-top: 1rem;
+        }
+
+        .review-user-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--accent);
+        }
+
+        .review-user-info h4 {
+            font-size: 0.95rem;
+            margin-bottom: 2px;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .review-user-info .source {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .review-user-info .source i {
+            color: #4285F4;
+        }
+
+        @media (max-width: 1024px) {
+            .review-card-item {
+                flex: 0 0 calc(50% - 1rem); /* 2 cards on tablet */
+            }
+        }
+
+        @media (max-width: 768px) {
+            .reviews-header-row {
+                flex-direction: column;
+                text-align: center;
+                align-items: center;
+            }
+
+            .google-rating-card-horizontal {
+                width: 100%;
+                max-width: 320px;
+            }
+
+            .review-card-item {
+                flex: 0 0 100%; /* 1 card on mobile */
+            }
+        }
+
+        /* Reviews Testimonials Slider Navigation Arrows */
+        .reviews-slider-wrapper {
+            position: relative;
+            width: 100%;
+            padding: 0 4rem;
+        }
+        .reviews-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: var(--bg-white);
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 10;
+            box-shadow: var(--shadow-lg);
+            transition: var(--transition-smooth);
+            color: var(--primary);
+        }
+        .reviews-arrow:hover {
+            background-color: var(--accent);
+            color: var(--primary);
+            transform: translateY(-50%) scale(1.1);
+        }
+        .reviews-arrow-left {
+            left: 0;
+        }
+        .reviews-arrow-right {
+            right: 0;
+        }
+        .reviews-arrow svg,
+        .hero-arrow svg {
+            width: 20px;
+            height: 20px;
+            display: block;
+            transition: var(--transition-smooth);
+        }
+        @media (max-width: 768px) {
+            .reviews-arrow {
+                display: none;
+            }
+            .reviews-slider-wrapper {
+                padding: 0;
+            }
+        }
+
+        /* --- TIMING & LOCATION SECTION --- */
+        .timing-location {
+            padding: 7rem 0;
+            background-color: var(--bg-light);
+        }
+
+        .timing-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 4rem;
+            align-items: stretch;
+        }
+
+        .timing-card {
+            background-color: var(--bg-white);
+            border-radius: 12px;
+            padding: 3rem 2.5rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .timing-card h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .timing-card h3 i {
+            color: var(--accent);
+        }
+
+        .schedule-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            margin-bottom: 2rem;
+        }
+
+        .schedule-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px dashed var(--border-color);
+            padding-bottom: 0.8rem;
+        }
+
+        .schedule-row:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .schedule-day {
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .schedule-time {
+            font-weight: 500;
+            color: var(--text-dark);
+            text-align: right;
+        }
+
+        .schedule-break {
+            font-size: 0.8rem;
+            color: var(--accent);
+            font-weight: 600;
+            display: block;
+        }
+
+        .map-card {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            position: relative;
+            min-height: 400px;
+            background-color: var(--bg-white);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .map-iframe-wrapper {
+            flex-grow: 1;
+            position: relative;
+            width: 100%;
+            height: 100%;
+        }
+
+        .map-iframe-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .map-details {
+            background-color: var(--bg-white);
+            padding: 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1.5rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .map-address {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .map-address i {
+            color: var(--accent);
+            font-size: 1.25rem;
+            margin-top: 3px;
+        }
+
+        .map-address p {
+            margin-bottom: 0;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* --- CONTACT & APPOINTMENT SECTION --- */
+        .contact {
+            padding: 7rem 0;
+            background-color: var(--bg-white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.80fr 1.20fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .contact-info-cards {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .contact-card {
+            background-color: var(--bg-light);
+            border-radius: 12px;
+            padding: 2rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            transition: var(--transition-smooth);
+        }
+
+        .contact-card:hover {
+            transform: translateX(5px);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .contact-card-icon {
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .contact-card-icon i {
+            font-size: 1.25rem;
+            color: var(--accent);
+        }
+
+        .contact-card-details h4 {
+            font-size: 1.1rem;
+            color: var(--primary);
+            margin-bottom: 0.25rem;
+        }
+
+        .contact-card-details p {
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .contact-card-details a {
+            font-weight: 600;
+            color: var(--primary-light);
+            font-size: 1rem;
+        }
+
+        .contact-card-details a:hover {
+            color: var(--accent);
+        }
+
+        .appointment-form-wrapper {
+            background-color: var(--bg-white);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow-lg);
+            border-radius: 12px;
+            padding: 3rem;
+            position: relative;
+        }
+
+        .appointment-form-wrapper h3 {
+            font-size: 1.75rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .appointment-form-wrapper p {
+            margin-bottom: 2rem;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .form-group-full {
+            grid-column: span 2;
+        }
+
+        .form-group label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            padding: 0.8rem 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            transition: var(--transition-smooth);
+            width: 100%;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+            background-color: var(--bg-white);
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* --- TOAST & MODAL FOR FORM --- */
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: var(--primary);
+            color: var(--bg-white);
+            padding: 1.5rem 2rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow-lg);
+            z-index: 2000;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            max-width: 450px;
+            border-left: 5px solid var(--accent);
+            transform: translateY(150px);
+            opacity: 0;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .toast.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .toast-title {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .toast-body {
+            font-size: 0.9rem;
+            line-height: 1.5;
+            font-weight: 300;
+        }
+
+        .toast-close {
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            background: transparent;
+            border: none;
+            color: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            font-size: 1rem;
+            transition: var(--transition-smooth);
+        }
+
+        .toast-close:hover {
+            color: var(--bg-white);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--primary);
+            color: var(--bg-white);
+            padding: 5rem 0 2rem 0;
+            border-top: 5px solid var(--accent);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1.5fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+        }
+
+        .footer-logo {
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-logo .logo-text {
+            color: var(--bg-white);
+        }
+
+        .footer-logo .logo-subtext {
+            color: var(--accent);
+        }
+
+        .footer-about p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+            max-width: 320px;
+        }
+
+        .footer-socials {
+            display: flex;
+            gap: 12px;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.08);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition-smooth);
+            color: var(--bg-white);
+        }
+
+        .social-link:hover {
+            background-color: var(--accent);
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .footer-links h4,
+        .footer-contact h4 {
+            font-size: 1.15rem;
+            color: var(--bg-white);
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-bottom: 8px;
+        }
+
+        .footer-links h4::after,
+        .footer-contact h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 35px;
+            height: 2px;
+            background-color: var(--accent);
+        }
+
+        .footer-links ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+            padding-left: 5px;
+        }
+
+        .footer-contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 1rem;
+        }
+
+        .footer-contact-item i {
+            color: var(--accent);
+            margin-top: 3px;
+        }
+
+        .footer-contact-item p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            margin-bottom: 0;
+        }
+
+        .footer-contact-item a {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+        }
+
+        .footer-contact-item a:hover {
+            color: var(--accent);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-bottom p {
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.5);
+            margin-bottom: 0;
+        }
+
+        .footer-bottom-links {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .footer-bottom-links a {
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        .footer-bottom-links a:hover {
+            color: var(--accent);
+        }
+
+        /* --- SCROLL ANIMATIONS --- */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-in-up.appear {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- SCROLLBAR --- */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-light);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-light);
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--primary);
+        }
+
+        /* --- ANIMATIONS KEYFRAMES --- */
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px) translateX(0);
+            }
+            50% {
+                transform: translateY(-8px) translateX(5px);
+            }
+            100% {
+                transform: translateY(0px) translateX(0);
+            }
+        }
+
+        /* --- RESPONSIVE MEDIA QUERIES --- */
+        @media (max-width: 1024px) {
+            html {
+                font-size: 15px;
+            }
+
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+
+            .about-grid,
+            .timing-grid,
+            .contact-grid {
+                gap: 3rem;
+            }
+
+            .footer-grid {
+                gap: 2rem;
+            }
+        }
+
+        @media (max-width: 991px) {
+            .hero-content h1 {
+                white-space: normal;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 120px 0 5rem 0;
+            }
+
+            .hero-stats {
+                margin-top: 1rem;
+            }
+
+            .about-grid,
+            .timing-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-image-wrapper {
+                max-width: 500px;
+                margin: 0 auto;
+            }
+
+            .about-experience-badge {
+                right: 0px;
+            }
+
+            .reviews-container {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .reviews-summary {
+                text-align: center;
+            }
+
+            .google-rating-card {
+                display: inline-flex;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .footer-about {
+                grid-column: span 2;
+                max-width: 100%;
+            }
+
+            .footer-about p {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                display: none;
+            }
+
+            .desktop-cta-only {
+                display: none;
+            }
+
+            .mobile-cta-only {
+                display: inline-flex;
+            }
+
+            /* Mobile Navigation Menu */
+            nav.mobile-active {
+                display: flex;
+                flex-direction: column;
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background-color: var(--primary);
+                padding: 2rem 1.5rem;
+                box-shadow: var(--shadow-lg);
+                border-bottom: 2px solid var(--accent);
+                z-index: 999;
+                gap: 1.5rem;
+                animation: slideDown 0.3s ease-out forwards;
+            }
+
+            header.scrolled nav.mobile-active {
+                top: 65px;
+            }
+
+            nav.mobile-active a {
+                color: var(--bg-white);
+                font-size: 1.1rem;
+                width: 100%;
+                text-align: center;
+            }
+
+            nav.mobile-active a::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            nav.mobile-active .nav-cta {
+                width: 100%;
+                text-align: center;
+                background-color: var(--accent);
+                color: var(--primary);
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .section-header h2 {
+                font-size: 1.85rem;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-group-full {
+                grid-column: span 1;
+            }
+
+            .appointment-form-wrapper {
+                padding: 2rem 1.5rem;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-about {
+                grid-column: span 1;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-content h1 {
+                font-size: 2.25rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .hero-buttons .btn {
+                width: 100%;
+            }
+
+            .hero-stats {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+
+            .about-experience-badge {
+                padding: 0.8rem 1.2rem;
+                right: -10px;
+            }
+
+            .about-features {
+                grid-template-columns: 1fr;
+            }
+
+            .timing-card {
+                padding: 2rem 1.5rem;
+            }
+
+            .map-details {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 1rem;
+            }
+
+            .map-details .btn {
+                width: 100%;
+            }
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- --- HEADER / NAVIGATION --- -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-tooth logo-icon"></i>
+                <div class="logo-details">
+                    <span class="logo-text">Bajaj Dental Clinic</span>
+                    <span class="logo-subtext">Dr. Gaurav Bajaj</span>
+                </div>
+            </a>
+            
+            <nav id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#contact" class="btn btn-accent nav-cta mobile-cta-only nav-link">Book Appointment</a>
+            </nav>
+
+            <a href="#contact" class="btn btn-accent nav-cta desktop-cta-only">Book Appointment</a>
+ 
+            <button class="hamburger" id="hamburger-menu" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- --- HERO SECTION --- -->
+    <section class="hero" id="home">
+        <div class="hero-bg-slider">
+            <div class="hero-slide active" style="background-image: linear-gradient(135deg, rgba(11, 37, 69, 0.83) 0%, rgba(19, 64, 116, 0.6) 100%), url('assets/gallery_treatment.png');"></div>
+            <div class="hero-slide" style="background-image: linear-gradient(135deg, rgba(11, 37, 69, 0.83) 0%, rgba(19, 64, 116, 0.6) 100%), url('assets/gallery_equipment.png');"></div>
+            <div class="hero-slide" style="background-image: linear-gradient(135deg, rgba(11, 37, 69, 0.83) 0%, rgba(19, 64, 116, 0.6) 100%), url('assets/gallery_sterilization.png');"></div>
+            <div class="hero-slide" style="background-image: linear-gradient(135deg, rgba(11, 37, 69, 0.83) 0%, rgba(19, 64, 116, 0.6) 100%), url('assets/gallery_aligners.png');"></div>
+            <div class="hero-slide" style="background-image: linear-gradient(135deg, rgba(11, 37, 69, 0.83) 0%, rgba(19, 64, 116, 0.6) 100%), url('assets/gallery_smile.png');"></div>
+        </div>
+        
+        <!-- Slideshow Navigation Arrows -->
+        <button class="hero-arrow hero-arrow-left" id="heroPrevBtn" aria-label="Previous slide">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="20" y1="12" x2="4" y2="12"></line>
+                <polyline points="10 18 4 12 10 6"></polyline>
+            </svg>
+        </button>
+        <button class="hero-arrow hero-arrow-right" id="heroNextBtn" aria-label="Next slide">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="4" y1="12" x2="20" y2="12"></line>
+                <polyline points="14 6 20 12 14 18"></polyline>
+            </svg>
+        </button>
+        
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fa-solid fa-medal"></i> Best Dental Clinic in Jhansi
+                    </div>
+                    <h1>Your Smile, Our Priority</h1>
+                    <p>Experience world-class, painless dental care with modern equipment and personalized treatment. Dr. Gaurav Bajaj offers expert clinical care to give you the perfect smile you deserve.</p>
+                    <div class="hero-buttons">
+                        <a href="tel:08840416064" class="btn btn-accent"><i class="fa-solid fa-phone"></i> Book Appointment</a>
+                        <a href="https://share.google/AVYlp6gQYIyQKXhCx" target="_blank" rel="noopener noreferrer" class="btn btn-outline-white"><i class="fa-solid fa-diamond-turn-right"></i> Get Directions</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">4.7 <i class="fa-solid fa-star" style="font-size: 1.1rem;"></i></span>
+                            <span class="stat-label">Google Rating</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">143+</span>
+                            <span class="stat-label">Happy Reviews</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">10+ Yrs</span>
+                            <span class="stat-label">Experience</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- ABOUT SECTION --- -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper fade-in-up">
+                    <div class="about-image-card">
+                        <img src="assets/doctor_profile.png" alt="Dr. Gaurav Bajaj - Senior Dentist" width="500" height="600">
+                    </div>
+                    <div class="about-experience-badge">
+                        <span class="years">10+</span>
+                        <span class="text">Years of<br>Excellence</span>
+                    </div>
+                </div>
+                
+                <div class="about-content fade-in-up">
+                    <h3>About the Doctor</h3>
+                    <h2>Dr. Gaurav Bajaj</h2>
+                    <p>Dr. Gaurav Bajaj is a highly experienced dental professional who is passionate about delivering exceptional, painless dental care to patients in Jhansi. With advanced training in modern dental technologies and implantology, Dr. Bajaj has established Bajaj Dental Clinic as a benchmark for quality family dentistry.</p>
+                    <p>Our philosophy is centered on patient comfort and comprehensive dental wellness. We understand that visiting a dentist can be anxiety-inducing, which is why we specialize in clinical techniques designed to ensure a stress-free and virtually painless treatment experience.</p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Painless Dental Procedures</span>
+                        </div>
+                        <div class="about-feature-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>State-of-the-Art Technology</span>
+                        </div>
+                        <div class="about-feature-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>100% Sterile & Hygienic Clinic</span>
+                        </div>
+                        <div class="about-feature-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Friendly & Empathetic Staff</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- SERVICES SECTION --- -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2>Our Dental Services</h2>
+                <p>Comprehensive care for every dental need, all under one roof.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card fade-in-up">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_general.jpg" alt="General Dentistry checkup" class="service-img" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <h3>General Dentistry</h3>
+                        <p>Routine check-ups, cleanings, and fillings to keep your teeth healthy.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card fade-in-up">
+                    <div class="service-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=600&q=80" alt="Teeth Cleaning Scaling" class="service-img" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Teeth Cleaning (Scaling)</h3>
+                        <p>Professional removal of plaque and tartar for a brighter smile.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card fade-in-up">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_extraction.jpg" alt="Tooth Extraction surgical room" class="service-img" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Tooth Extraction</h3>
+                        <p>Safe and painless removal, including wisdom teeth extraction.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="service-card fade-in-up">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_whitening.jpg" alt="Teeth Whitening treatment" class="service-img" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Teeth Whitening</h3>
+                        <p>Brighten your smile with professional whitening treatments.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="service-card fade-in-up">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_rct.jpg" alt="Root Canal Treatment" class="service-img" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Root Canal Treatment</h3>
+                        <p>Pain-free RCT with modern endodontic tools and techniques.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="service-card fade-in-up">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_crowns_bridges.jpg" alt="Dental Crowns & Bridges model" class="service-img" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Dental Crowns & Bridges</h3>
+                        <p>Restore damaged or missing teeth with natural-looking solutions.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 7 -->
+                <div class="service-card fade-in-up">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_implants.jpg" alt="Dental Implants titanium model" class="service-img" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Dental Implants</h3>
+                        <p>Permanent, natural-looking tooth replacement for lasting results.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 8 -->
+                <div class="service-card fade-in-up">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_orthodontics.jpg" alt="Orthodontic Treatment clear aligners braces" class="service-img" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Orthodontic Treatment</h3>
+                        <p>Braces and aligners for a perfectly aligned, beautiful smile.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 9 -->
+                <div class="service-card fade-in-up">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_pediatric.jpg" alt="Pediatric Dentistry child dentist" class="service-img" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Pediatric Dentistry</h3>
+                        <p>Gentle, caring dental treatments specially designed for children.</p>
+                    </div>
+                </div>
+ 
+                <!-- Service 10 -->
+                <div class="service-card fade-in-up">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_gum_treatment.jpg" alt="Gum Disease Treatment" class="service-img" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Gum Treatment</h3>
+                        <p>Expert care for gum disease and periodontal issues.</p>
+                    </div>
+                </div>
+ 
+                <!-- Service 11 -->
+                <div class="service-card fade-in-up">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_veneers.jpg" alt="Porcelain Veneers cosmetic makeover" class="service-img" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Veneers</h3>
+                        <p>Cosmetic porcelain veneers for stunning smile makeovers.</p>
+                    </div>
+                </div>
+ 
+                <!-- Service 12 -->
+                <div class="service-card fade-in-up">
+                    <div class="service-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=600&q=80" alt="Emergency Dental Care checkup" class="service-img" loading="lazy">
+                    </div>
+                    <div class="service-card-body">
+                        <h3>Emergency Dental Care</h3>
+                        <p>Immediate care for dental emergencies — when you need it most.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- WHY CHOOSE US SECTION --- -->
+    <section class="why-choose" id="why-choose">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2>Why Choose Bajaj Dental Clinic?</h2>
+                <p>We combine patient-first care, advanced clinical technologies, and an unwavering commitment to quality standards.</p>
+            </div>
+            
+            <div class="why-grid">
+                <div class="why-card fade-in-up">
+                    <i class="fa-solid fa-user-doctor why-icon"></i>
+                    <h3>Experienced Doctor</h3>
+                    <p>Dr. Gaurav Bajaj brings over a decade of clinical dental experience, specializing in advanced implants and complex cosmetic surgery.</p>
+                </div>
+                
+                <div class="why-card fade-in-up">
+                    <i class="fa-solid fa-microscope why-icon"></i>
+                    <h3>Modern Equipment</h3>
+                    <p>We leverage top-tier dental tools, modern digital dental imaging, and sterile machinery for precise diagnosis and execution.</p>
+                </div>
+                
+                <div class="why-card fade-in-up">
+                    <i class="fa-solid fa-face-smile why-icon"></i>
+                    <h3>Painless Treatment</h3>
+                    <p>Our clinical procedures utilize advanced localized pain relief and highly gentle dental techniques for maximum patient comfort.</p>
+                </div>
+                
+                <div class="why-card fade-in-up">
+                    <i class="fa-solid fa-wallet why-icon"></i>
+                    <h3>Affordable Pricing</h3>
+                    <p>We make excellent dental health accessible by offering transparent, competitive pricing plans with no hidden charges.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- GALLERY SECTION --- -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2>Our Smile & Clinic Gallery</h2>
+                <p>Take a virtual tour of our modern facilities and see some of the happy smiles we've helped shape.</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <!-- Gallery 1 -->
+                <div class="gallery-item fade-in-up">
+                    <img src="assets/gallery_reception.png" alt="Luxurious Clinic Reception Lobby" width="400" height="300" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Reception Lobby</span>
+                    </div>
+                </div>
+                
+                <!-- Gallery 2 -->
+                <div class="gallery-item fade-in-up">
+                    <img src="assets/gallery_treatment.png" alt="Advanced Treatment Operatory" width="400" height="300" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Modern Treatment Operatory</span>
+                    </div>
+                </div>
+                
+                <!-- Gallery 3 -->
+                <div class="gallery-item fade-in-up">
+                    <img src="assets/gallery_smile.png" alt="Happy Post-Treatment Smile" width="400" height="300" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Healthy, Beautiful Smile</span>
+                    </div>
+                </div>
+                
+                <!-- Gallery 4 -->
+                <div class="gallery-item fade-in-up">
+                    <img src="assets/gallery_equipment.png" alt="High-Tech Dental Equipment" width="400" height="300" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Precision Diagnostics</span>
+                    </div>
+                </div>
+
+                <!-- Gallery 5 -->
+                <div class="gallery-item fade-in-up">
+                    <img src="assets/gallery_sterilization.png" alt="100% Sterile Sterilization Room" width="400" height="300" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Sanitized & Sterile Lab</span>
+                    </div>
+                </div>
+
+                <!-- Gallery 6 -->
+                <div class="gallery-item fade-in-up">
+                    <img src="assets/gallery_aligners.png" alt="Cosmetic Aligners Orthodontics" width="400" height="300" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Orthodontic Aligners</span>
+                    </div>
+                </div>
+
+                <!-- Gallery 7 -->
+                <div class="gallery-item fade-in-up">
+                    <img src="assets/gallery_pediatric.png" alt="Kids Happy Dental Consultation" width="400" height="300" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Pediatric Care</span>
+                    </div>
+                </div>
+
+                <!-- Gallery 8 -->
+                <div class="gallery-item fade-in-up">
+                    <img src="assets/gallery_consultation.png" alt="Consultation and Treatment Advice" width="400" height="300" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Expert Consultation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- REVIEWS SECTION --- -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="reviews-container">
+                <!-- Upper Row: Heading & Rating Card side-by-side -->
+                <div class="reviews-header-row fade-in-up">
+                    <div class="reviews-title-block">
+                        <h2>What Our Patients Say</h2>
+                        <p>We take pride in delivering smiles. Read what our regular patients have to say about their clinical treatment experience with us.</p>
+                    </div>
+                    <div class="google-rating-card-horizontal">
+                        <div class="google-logo-row">
+                            <i class="fa-brands fa-google"></i>
+                            <span>Google Reviews</span>
+                        </div>
+                        <div class="rating-details-row">
+                            <span class="rating-big">4.7</span>
+                            <span class="stars-row">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </span>
+                            <span class="rating-sub">Based on 143 reviews</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Lower Row: Multiple Review Cards Slider -->
+                <div class="reviews-slider-wrapper fade-in-up">
+                    <!-- Navigation Arrows -->
+                    <button class="reviews-arrow reviews-arrow-left" id="reviewsPrevBtn" aria-label="Previous reviews">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="20" y1="12" x2="4" y2="12"></line>
+                            <polyline points="10 18 4 12 10 6"></polyline>
+                        </svg>
+                    </button>
+                    <button class="reviews-arrow reviews-arrow-right" id="reviewsNextBtn" aria-label="Next reviews">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="4" y1="12" x2="20" y2="12"></line>
+                            <polyline points="14 6 20 12 14 18"></polyline>
+                        </svg>
+                    </button>
+                    
+                    <div class="reviews-slider-outer">
+                        <div class="reviews-slider-track" id="reviewsWrapper">
+                            <!-- Review 1 -->
+                            <div class="review-card-item">
+                                <div>
+                                    <div class="review-card-rating">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <div class="review-card-text">
+                                        "The service, professionalism and quality of treatment is incredible."
+                                    </div>
+                                </div>
+                                <div class="review-card-user">
+                                    <img src="assets/reviewer_siddharth.png" alt="Siddharth Sharma" class="review-user-avatar" loading="lazy">
+                                    <div class="review-user-info">
+                                        <h4>Siddharth Sharma</h4>
+                                        <span class="source"><i class="fa-brands fa-google"></i> Google Local Guide</span>
+                                    </div>
+                                </div>
+                            </div>
+                        
+                        <!-- Review 2 -->
+                        <div class="review-card-item">
+                            <div>
+                                <div class="review-card-rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="review-card-text">
+                                    "I would surely recommend this place for all your dental needs."
+                                </div>
+                            </div>
+                            <div class="review-card-user">
+                                <img src="assets/reviewer_priyanka.png" alt="Priyanka Patel" class="review-user-avatar" loading="lazy">
+                                <div class="review-user-info">
+                                    <h4>Priyanka Patel</h4>
+                                    <span class="source"><i class="fa-brands fa-google"></i> Google Maps Reviewer</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Review 3 -->
+                        <div class="review-card-item">
+                            <div>
+                                <div class="review-card-rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="review-card-text">
+                                    "Dr. Gaurav Bajaj is extremely polite, humble and experienced. He explained my treatment procedure very clearly. Highly satisfied with the crown work!"
+                                </div>
+                            </div>
+                            <div class="review-card-user">
+                                <img src="assets/reviewer_amit.png" alt="Amit Verma" class="review-user-avatar" loading="lazy">
+                                <div class="review-user-info">
+                                    <h4>Amit Verma</h4>
+                                    <span class="source"><i class="fa-brands fa-google"></i> Google Maps Reviewer</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Review 4 -->
+                        <div class="review-card-item">
+                            <div>
+                                <div class="review-card-rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <div class="review-card-text">
+                                    "Very neat, clean, and hygienic clinic in Jhansi. They use sterilized instruments and modern machines. Painless root canal done here."
+                                </div>
+                            </div>
+                            <div class="review-card-user">
+                                <img src="assets/reviewer_deepa.png" alt="Deepa Saxena" class="review-user-avatar" loading="lazy">
+                                <div class="review-user-info">
+                                    <h4>Deepa Saxena</h4>
+                                    <span class="source"><i class="fa-brands fa-google"></i> Google Maps Reviewer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- --- TIMING & LOCATION SECTION --- -->
+    <section class="timing-location" id="timing">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2>Our Timings & Location</h2>
+                <p>Plan your visit to Bajaj Dental Clinic. We operate morning and evening sessions for your convenience.</p>
+            </div>
+            
+            <div class="timing-grid">
+                <!-- Working Hours -->
+                <div class="timing-card fade-in-up">
+                    <div>
+                        <h3><i class="fa-regular fa-clock"></i> Clinic Hours</h3>
+                        <div class="schedule-list">
+                            <div class="schedule-row">
+                                <span class="schedule-day">Monday - Saturday</span>
+                                <span class="schedule-time">
+                                    10:00 AM - 02:00 PM<br>
+                                    <span class="schedule-break"><i class="fa-solid fa-coffee"></i> Lunch & Sterilization Break (02:00 PM - 05:00 PM)</span>
+                                    05:00 PM - 09:00 PM
+                                </span>
+                            </div>
+                            <div class="schedule-row">
+                                <span class="schedule-day">Sunday</span>
+                                <span class="schedule-time" style="color: #EF4444; font-weight: 600;">Closed (Appointments Only)</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <a href="#contact" class="btn btn-primary" style="width: 100%;"><i class="fa-solid fa-calendar-check"></i> Book a Time Slot</a>
+                    </div>
+                </div>
+                
+                <!-- Google Maps Frame -->
+                <div class="map-card fade-in-up">
+                    <div class="map-iframe-wrapper">
+                        <!-- Free, API-key-free Google Map iframe pointing to the clinic address -->
+                        <iframe 
+                            src="https://maps.google.com/maps?q=Bajaj%20Dental%20Clinic%201st%20Floor%20Pariwar%20Plaza%20Sipri%20Bazar%20Jhansi&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <div class="map-details">
+                        <div class="map-address">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <p>1st Floor, Pariwar Plaza, Sipri Bazar, Jhansi, Uttar Pradesh 284003</p>
+                            </div>
+                        </div>
+                        <a href="https://share.google/AVYlp6gQYIyQKXhCx" target="_blank" rel="noopener noreferrer" class="btn btn-accent" style="flex-shrink: 0;"><i class="fa-solid fa-diamond-turn-right"></i> Navigate</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- CONTACT & APPOINTMENT SECTION --- -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2>Contact & Book Appointment</h2>
+                <p>Have a question or want to reserve a slot? Call us directly or fill out the quick form below.</p>
+            </div>
+            
+            <div class="contact-grid">
+                <!-- Contact Info cards -->
+                <div class="contact-info-cards fade-in-up">
+                    <!-- Phone Card -->
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div class="contact-card-details">
+                            <h4>Phone Number</h4>
+                            <p>Call us to request an instant booking</p>
+                            <a href="tel:08840416064">088404 16064</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Location Card -->
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </div>
+                        <div class="contact-card-details">
+                            <h4>Clinic Location</h4>
+                            <p>1st Floor, Pariwar Plaza, Sipri Bazar</p>
+                            <p style="color: var(--text-dark); font-weight: 500;">Jhansi, UP 284003</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Email Card -->
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div class="contact-card-details">
+                            <h4>Email Address</h4>
+                            <p>For inquiries and feedback</p>
+                            <a href="mailto:info@bajajdentalclinic.com">info@bajajdentalclinic.com</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Appointment Form -->
+                <div class="appointment-form-wrapper fade-in-up">
+                    <h3>Request Appointment</h3>
+                    <p>Fill out the form below. Our clinic coordinator will call you back to confirm your booking.</p>
+                    
+                    <form id="appointmentForm" novalidate>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phoneNumber">Phone Number *</label>
+                                <input type="tel" id="phoneNumber" placeholder="10-digit mobile number" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="preferredDate">Preferred Date *</label>
+                                <input type="date" id="preferredDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="preferredSession">Preferred Session</label>
+                                <select id="preferredSession">
+                                    <option value="Morning (10:00 AM - 02:00 PM)">Morning Session (10 AM - 2 PM)</option>
+                                    <option value="Evening (05:00 PM - 09:00 PM)">Evening Session (5 PM - 9 PM)</option>
+                                </select>
+                            </div>
+                            <div class="form-group form-group-full">
+                                <label for="message">Medical History / Message</label>
+                                <textarea id="message" placeholder="Please describe any issues or dental history (optional)"></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.05rem;">
+                            <span id="submitText"><i class="fa-solid fa-circle-check"></i> Submit Request</span>
+                            <span id="submitSpinner" style="display: none;"><i class="fa-solid fa-circle-notch fa-spin"></i> Processing...</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- FOOTER --- -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Info Column -->
+                <div class="footer-about">
+                    <a href="#home" class="logo footer-logo">
+                        <i class="fa-solid fa-tooth logo-icon"></i>
+                        <div class="logo-details">
+                            <span class="logo-text">Bajaj Dental Clinic</span>
+                            <span class="logo-subtext" style="color: var(--accent);">Dr. Gaurav Bajaj</span>
+                        </div>
+                    </a>
+                    <p>Providing high-quality, clinical dental care with a painless experience. Visit us at Pariwar Plaza, Jhansi for comprehensive family dentistry.</p>
+                    <div class="footer-socials">
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://share.google/AVYlp6gQYIyQKXhCx" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Google Maps"><i class="fa-brands fa-google"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Links Column -->
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Dentist</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#why-choose">Why Choose Us</a></li>
+                        <li><a href="#gallery">Clinic Gallery</a></li>
+                        <li><a href="#reviews">Patient Reviews</a></li>
+                        <li><a href="#timing">Clinic Timings</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Column -->
+                <div class="footer-contact">
+                    <h4>Clinic Details</h4>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p>1st Floor, Pariwar Plaza, Sipri Bazar, Jhansi, Uttar Pradesh 284003</p>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <p><a href="tel:08840416064">088404 16064</a></p>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <p><a href="mailto:info@bajajdentalclinic.com">info@bajajdentalclinic.com</a></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bajaj Dental Clinic. All Rights Reserved. Designed for Excellence.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- --- TOAST NOTIFICATION --- -->
+    <div id="toastNotification" class="toast" role="alert">
+        <button class="toast-close" id="toastClose" aria-label="Close toast">&times;</button>
+        <div class="toast-title">
+            <i class="fa-solid fa-circle-check"></i> Request Received!
+        </div>
+        <div class="toast-body" id="toastMessage">
+            Thank you for your request. We will contact you soon.
+        </div>
+    </div>
+
+    <!-- --- JAVASCRIPT FOR LOGIC & INTERACTIONS --- -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // Hero Background Slider Autoplay & Manual Control
+            const heroSlides = document.querySelectorAll('.hero-slide');
+            const heroPrevBtn = document.getElementById('heroPrevBtn');
+            const heroNextBtn = document.getElementById('heroNextBtn');
+            
+            if (heroSlides.length > 0) {
+                let currentHeroSlide = 0;
+                let heroInterval;
+
+                function showSlide(index) {
+                    heroSlides[currentHeroSlide].classList.remove('active');
+                    currentHeroSlide = (index + heroSlides.length) % heroSlides.length;
+                    heroSlides[currentHeroSlide].classList.add('active');
+                }
+
+                function startHeroAutoplay() {
+                    heroInterval = setInterval(() => {
+                        showSlide(currentHeroSlide + 1);
+                    }, 4500); // Transitions background image every 4.5 seconds
+                }
+
+                function resetHeroAutoplay() {
+                    clearInterval(heroInterval);
+                    startHeroAutoplay();
+                }
+
+                if (heroPrevBtn && heroNextBtn) {
+                    heroPrevBtn.addEventListener('click', () => {
+                        showSlide(currentHeroSlide - 1);
+                        resetHeroAutoplay();
+                    });
+                    heroNextBtn.addEventListener('click', () => {
+                        showSlide(currentHeroSlide + 1);
+                        resetHeroAutoplay();
+                    });
+                }
+
+                startHeroAutoplay();
+            }
+
+            // 1. MOBILE NAVIGATION DRAWER
+            const hamburger = document.getElementById('hamburger-menu');
+            const navMenu = document.getElementById('nav-menu');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            hamburger.addEventListener('click', () => {
+                hamburger.classList.toggle('active');
+                navMenu.classList.toggle('mobile-active');
+            });
+
+            // Close mobile menu on click of nav link
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('mobile-active');
+                });
+            });
+
+            // 2. STICKY HEADER ON SCROLL
+            const header = document.getElementById('header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+
+            // 3. ACTIVE NAVIGATION LINK HIGH-LIGHTING ON SCROLL
+            const sections = document.querySelectorAll('section');
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    // Trigger active link switch slightly before element reaches top
+                    if (window.scrollY >= (sectionTop - 150)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href').slice(1) === current) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+
+            // 4. ANIMATE ON SCROLL (Intersection Observer)
+            const fadeElements = document.querySelectorAll('.fade-in-up');
+            
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px' // Trigger slightly before element is in full view
+            };
+
+            const scrollObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('appear');
+                        observer.unobserve(entry.target); // Stop observing once animated
+                    }
+                });
+            }, observerOptions);
+
+            fadeElements.forEach(el => scrollObserver.observe(el));
+
+            // Set minimum date selector on form to today's date
+            const dateInput = document.getElementById('preferredDate');
+            if (dateInput) {
+                const today = new Date().toISOString().split('T')[0];
+                dateInput.setAttribute('min', today);
+            }
+
+            // 5. APPOINTMENT FORM VALIDATION & INTERACTIVE SUBMISSION
+            const form = document.getElementById('appointmentForm');
+            const submitText = document.getElementById('submitText');
+            const submitSpinner = document.getElementById('submitSpinner');
+            const toast = document.getElementById('toastNotification');
+            const toastClose = document.getElementById('toastClose');
+            const toastMessage = document.getElementById('toastMessage');
+
+            // Close toast on click
+            toastClose.addEventListener('click', () => {
+                toast.classList.remove('show');
+            });
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const fullName = document.getElementById('fullName').value.trim();
+                const phoneNumber = document.getElementById('phoneNumber').value.trim();
+                const preferredDate = document.getElementById('preferredDate').value;
+                const preferredSession = document.getElementById('preferredSession').value;
+
+                // Field validation checks
+                if (!fullName) {
+                    showValidationAlert("Please enter your full name.");
+                    return;
+                }
+
+                if (!phoneNumber) {
+                    showValidationAlert("Please enter your phone number.");
+                    return;
+                }
+
+                // Match 10 digit Indian Phone format
+                const phonePattern = /^[0-9]{10}$/;
+                if (!phonePattern.test(phoneNumber.replace(/[\s-+]/g, ''))) {
+                    showValidationAlert("Please enter a valid 10-digit mobile number.");
+                    return;
+                }
+
+                if (!preferredDate) {
+                    showValidationAlert("Please select a preferred date for your appointment.");
+                    return;
+                }
+
+                // Show spinner, hide text
+                submitText.style.display = 'none';
+                submitSpinner.style.display = 'inline-block';
+                form.querySelector('button[type="submit"]').disabled = true;
+
+                // Mock API call transition
+                setTimeout(() => {
+                    // Reset button states
+                    submitText.style.display = 'inline-block';
+                    submitSpinner.style.display = 'none';
+                    form.querySelector('button[type="submit"]').disabled = false;
+
+                    // Trigger toast with user details
+                    toastMessage.innerHTML = `<strong>Thank you, ${fullName}!</strong> Your booking request for <strong>${preferredDate}</strong> during the <strong>${preferredSession}</strong> has been received. Our clinical coordinator will call you back on <strong>${phoneNumber}</strong> shortly to confirm your slot.`;
+                    toast.classList.add('show');
+
+                    // Reset form fields
+                    form.reset();
+
+                    // Auto-hide toast after 8 seconds
+                    setTimeout(() => {
+                        toast.classList.remove('show');
+                    }, 8000);
+
+                }, 1500);
+            });
+
+            // --- REVIEWS SLIDER INTERACTIVITY ---
+            const track = document.getElementById('reviewsWrapper');
+            const reviewsPrevBtn = document.getElementById('reviewsPrevBtn');
+            const reviewsNextBtn = document.getElementById('reviewsNextBtn');
+
+            if (track) {
+                const originalCards = Array.from(track.children);
+                const originalCardCount = originalCards.length;
+
+                // Clone cards to implement infinite visual wrap loop
+                originalCards.forEach(card => {
+                    const clone = card.cloneNode(true);
+                    track.appendChild(clone);
+                });
+
+                let index = 0;
+                let slideInterval;
+                let cardWidth = track.firstElementChild.getBoundingClientRect().width;
+                let gap = parseFloat(window.getComputedStyle(track).gap) || 0;
+
+                function getSlideDistance() {
+                    return cardWidth + gap;
+                }
+
+                function updateSlider() {
+                    track.style.transition = 'transform 0.6s cubic-bezier(0.25, 1, 0.5, 1)';
+                    track.style.transform = `translateX(-${index * getSlideDistance()}px)`;
+                }
+
+                function slideForward() {
+                    index++;
+                    updateSlider();
+
+                    // Reset when reaching the start of the cloned elements block
+                    if (index >= originalCardCount) {
+                        setTimeout(() => {
+                            track.style.transition = 'none';
+                            index = 0;
+                            track.style.transform = `translateX(0)`;
+                        }, 600);
+                    }
+                }
+
+                function slideBackward() {
+                    if (index === 0) {
+                        // Instantly jump to clone block end
+                        track.style.transition = 'none';
+                        index = originalCardCount;
+                        track.style.transform = `translateX(-${index * getSlideDistance()}px)`;
+                        // Force reflow
+                        track.offsetHeight;
+                    }
+                    index--;
+                    updateSlider();
+                }
+
+                function startAutoplay() {
+                    slideInterval = setInterval(slideForward, 4000); // Autoplay slide every 4 seconds
+                }
+
+                function stopAutoplay() {
+                    clearInterval(slideInterval);
+                }
+
+                function resetAutoplay() {
+                    stopAutoplay();
+                    startAutoplay();
+                }
+
+                // Autoplay slider
+                startAutoplay();
+
+                if (reviewsPrevBtn && reviewsNextBtn) {
+                    reviewsPrevBtn.addEventListener('click', () => {
+                        slideBackward();
+                        resetAutoplay();
+                    });
+                    reviewsNextBtn.addEventListener('click', () => {
+                        slideForward();
+                        resetAutoplay();
+                    });
+                }
+
+                // Hover pause listeners
+                const sliderOuter = track.closest('.reviews-slider-wrapper') || track.parentElement;
+                sliderOuter.addEventListener('mouseenter', stopAutoplay);
+                sliderOuter.addEventListener('mouseleave', startAutoplay);
+
+                // Resize recalculation handler
+                window.addEventListener('resize', () => {
+                    cardWidth = track.firstElementChild.getBoundingClientRect().width;
+                    gap = parseFloat(window.getComputedStyle(track).gap) || 0;
+                    track.style.transition = 'none';
+                    track.style.transform = `translateX(-${index * getSlideDistance()}px)`;
+                });
+            }
+
+            function showValidationAlert(message) {
+                toastMessage.innerHTML = `<span style="color: #EF4444;"><i class="fa-solid fa-triangle-exclamation"></i> <strong>Validation Error:</strong></span> ${message}`;
+                // Temporary change toast title for validation
+                const title = toast.querySelector('.toast-title');
+                const originalTitle = title.innerHTML;
+                title.innerHTML = `<i class="fa-solid fa-triangle-exclamation" style="color: #EF4444;"></i> Attention Required`;
+                toast.style.borderLeftColor = '#EF4444';
+                toast.classList.add('show');
+                
+                setTimeout(() => {
+                    toast.classList.remove('show');
+                    // Reset back to standard look after animation closes
+                    setTimeout(() => {
+                        title.innerHTML = originalTitle;
+                        toast.style.borderLeftColor = 'var(--accent)';
+                    }, 500);
+                }, 4000);
+            }
+        });
+    </script>
+</body>
+</html>
